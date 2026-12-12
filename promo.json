@@ -14,21 +14,21 @@
   "stories": [
     {
       "id": "story-advertising",
-      "enabled": false,
+      "enabled": true,
       "title": "تبلیغ در کاربان",
       "image": "",
       "link": ""
     },
     {
       "id": "story-tip",
-      "enabled": false,
+      "enabled": true,
       "title": "نکته نگهداری",
       "image": "",
       "link": ""
     },
     {
       "id": "story-support",
-      "enabled": false,
+      "enabled": true,
       "title": "حمایت از ما",
       "image": "",
       "link": ""
@@ -37,7 +37,7 @@
   "banners": [
     {
       "id": "banner-placeholder",
-      "enabled": false,
+      "enabled": true,
       "badge": "تبلیغ",
       "title": "اینجا جای تبلیغ شماست",
       "subtitle": "کاربان را به رانندگان معرفی کنید.",
@@ -46,7 +46,7 @@
     },
     {
       "id": "banner-service",
-      "enabled": false,
+      "enabled": true,
       "badge": "پیشنهاد",
       "title": "سرویس دوره‌ای با تخفیف",
       "subtitle": "با نشان دادن کاربان در تعمیرگاه، تخفیف بگیرید.",
@@ -55,7 +55,7 @@
     },
     {
       "id": "banner-support",
-      "enabled": false,
+      "enabled": true,
       "badge": "حمایت",
       "title": "کاربان را نگه دارید",
       "subtitle": "با یک حمایت کوچک، توسعه برنامه ادامه پیدا می‌کند.",
