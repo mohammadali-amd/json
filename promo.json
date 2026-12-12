@@ -32,6 +32,27 @@
       "title": "حمایت از ما",
       "image": "",
       "link": ""
+    },
+    {
+      "id": "test1",
+      "enabled": true,
+      "title": "تست 1",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "test2",
+      "enabled": true,
+      "title": "تست 2",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "test3",
+      "enabled": true,
+      "title": "تست 3",
+      "image": "",
+      "link": ""
     }
   ],
   "banners": [
