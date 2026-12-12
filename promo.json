@@ -1,0 +1,109 @@
+{
+  "format": "carban-promo",
+  "version": 1,
+  "updatedAt": "2026-12-12T00:00:00Z",
+  "update": {
+    "enabled": false,
+    "minimumVersionCode": 1,
+    "latestVersionCode": 1,
+    "allowSkip": true,
+    "title": "نسخه تازه کاربان آماده است",
+    "message": "برای دسترسی به امکانات جدید و رفع اشکال‌ها، برنامه را به‌روز کنید.",
+    "url": "https://play.google.com/store/apps/details?id=com.carban.app"
+  },
+  "stories": [
+    {
+      "id": "story-advertising",
+      "enabled": false,
+      "title": "تبلیغ در کاربان",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "story-tip",
+      "enabled": false,
+      "title": "نکته نگهداری",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "story-support",
+      "enabled": false,
+      "title": "حمایت از ما",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner-placeholder",
+      "enabled": false,
+      "badge": "تبلیغ",
+      "title": "اینجا جای تبلیغ شماست",
+      "subtitle": "کاربان را به رانندگان معرفی کنید.",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "banner-service",
+      "enabled": false,
+      "badge": "پیشنهاد",
+      "title": "سرویس دوره‌ای با تخفیف",
+      "subtitle": "با نشان دادن کاربان در تعمیرگاه، تخفیف بگیرید.",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "banner-support",
+      "enabled": false,
+      "badge": "حمایت",
+      "title": "کاربان را نگه دارید",
+      "subtitle": "با یک حمایت کوچک، توسعه برنامه ادامه پیدا می‌کند.",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "advertising": {
+    "headline": "در کاربان تبلیغ کنید",
+    "description": "برندها و تعمیرگاه‌ها می‌توانند در صفحه اصلی کاربان بنر و استوری بگذارند. مخاطب شما رانندگانی هستند که به نگهداری خودرو اهمیت می‌دهند.",
+    "contacts": [
+      {
+        "id": "contact-telegram",
+        "channel": "telegram",
+        "label": "تلگرام",
+        "value": "@carbanads",
+        "url": "https://t.me/carbanads"
+      },
+      {
+        "id": "contact-instagram",
+        "channel": "instagram",
+        "label": "اینستاگرام",
+        "value": "@carban.app",
+        "url": "https://instagram.com/carban.app"
+      },
+      {
+        "id": "contact-email",
+        "channel": "email",
+        "label": "ایمیل",
+        "value": "ads@carban.app",
+        "url": "mailto:ads@carban.app"
+      }
+    ]
+  },
+  "support": {
+    "title": "حمایت از کاربان",
+    "message": "کاربان بدون تبلیغات مزاحم ساخته شده است. اگر برایتان مفید بود، با یک حمایت کوچک به ادامه توسعه کمک کنید.",
+    "options": [
+      {
+        "id": "support-telegram",
+        "title": "هماهنگی از تلگرام",
+        "url": "https://t.me/carbanads"
+      },
+      {
+        "id": "support-instagram",
+        "title": "پیام در اینستاگرام",
+        "url": "https://instagram.com/carban.app"
+      }
+    ]
+  }
+}
