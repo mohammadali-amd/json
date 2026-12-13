@@ -14,46 +14,25 @@
   "stories": [
     {
       "id": "story-advertising",
-      "enabled": true,
+      "enabled": false,
       "title": "تبلیغ در کاربان",
       "image": "",
       "link": ""
     },
     {
       "id": "story-tip",
-      "enabled": true,
+      "enabled": false,
       "title": "نکته نگهداری",
       "image": "",
       "link": ""
     },
     {
       "id": "story-support",
-      "enabled": true,
+      "enabled": false,
       "title": "حمایت از ما",
       "image": "",
       "link": ""
     },
-    {
-      "id": "test1",
-      "enabled": true,
-      "title": "تست 1",
-      "image": "",
-      "link": ""
-    },
-    {
-      "id": "test2",
-      "enabled": true,
-      "title": "تست 2",
-      "image": "",
-      "link": ""
-    },
-    {
-      "id": "test3",
-      "enabled": true,
-      "title": "تست 3",
-      "image": "",
-      "link": ""
-    }
   ],
   "banners": [
     {
@@ -113,7 +92,7 @@
   },
   "support": {
     "title": "حمایت از کاربان",
-    "message": "کاربان بدون تبلیغات مزاحم ساخته شده است. اگر برایتان مفید بود، با یک حمایت کوچک به ادامه توسعه کمک کنید.",
+    "message": "اگر این برنامه برایتان مفید بود، با یک حمایت کوچک به ادامه توسعه کمک کنید.",
     "options": [
       {
         "id": "support-telegram",
